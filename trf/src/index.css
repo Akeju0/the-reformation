@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.hero{
+  background-image: url("https://res.cloudinary.com/reformation/image/upload/c_scale,w_3840,w_1920/v1/home%20banner%202025/10.26.Holiday-Party-Dressing.Desktop?_i=AH");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
